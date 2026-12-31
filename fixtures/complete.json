@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "snapshot_id": "synthetic-2026-10",
+  "period": {
+    "start": "2026-10-01",
+    "end": "2026-11-01"
+  },
+  "expected_total": 3,
+  "pages": [
+    {
+      "cursor": null,
+      "next_cursor": "page-2",
+      "snapshot_id": "synthetic-2026-10",
+      "items": [
+        {
+          "id": "demo-001",
+          "event_at": "2026-10-01T00:00:00Z"
+        },
+        {
+          "id": "demo-002",
+          "event_at": "2026-10-15T12:00:00Z"
+        }
+      ]
+    },
+    {
+      "cursor": "page-2",
+      "next_cursor": null,
+      "snapshot_id": "synthetic-2026-10",
+      "items": [
+        {
+          "id": "demo-003",
+          "event_at": "2026-10-31T23:59:59Z"
+        }
+      ]
+    }
+  ]
+}
